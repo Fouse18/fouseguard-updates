@@ -1,5 +1,5 @@
 {
-    "version": "7.0.0",
+    "version": "7.0.1",
     "changelog": "ГЛОБАЛЬНОЕ ВОЗРОЖДЕНИЕ! Новое ядро сканирования, Честный Игровой Буст, Божественный Пантеон наград и исправление критических багов.",
     "url": https://github.com/Fouse18/fouseguard-updates/releases/download/v7.0.0/FouseGuard.exe
 }
