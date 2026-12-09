@@ -1,5 +1,5 @@
 {
     "version": "7.0.1",
     "changelog": "Исправлены ложные срабатывания на установщики, добавлена поддержка датчиков Intel, починено автообновление.",
-    "url": "ССЫЛКА_НА_ТВОЙ_FouseGuard_v7.1.exe"
+    "url": "https://github.com/Fouse18/fouseguard-updates/releases/download/v7.0.1/FouseGuard_v7.1.exe"
 }
